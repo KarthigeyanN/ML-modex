@@ -1,4 +1,4 @@
-## Client-Side Demo Website Created ✅
+## Client-Side Demo Website
 
 The `demo-website/` directory contains a fully client-side (no server required) web application that lets you:
 
