@@ -1,0 +1,21 @@
+{
+  "best_feature_set": "descriptors",
+  "best_model": "Support_Vector_RBF",
+  "target_column": "measured_log_solubility",
+  "timestamp": "2026-07-21T16:14:25.955098",
+  "metrics": {
+    "Test_R2": 0.8841995655653536,
+    "Test_RMSE": 0.7398418057731739,
+    "Test_MAE": 0.5143856880730157,
+    "Explained_Variance": 0.8841997606186534,
+    "Max_Error": 3.806384891110981,
+    "Train_R2": 0.9573753424959778,
+    "Train_RMSE": 0.4284645810115931,
+    "Train_MAE": 0.2880011981252648,
+    "CV_R2_mean": 0.8895794053409803,
+    "CV_R2_std": 0.007177117550904746,
+    "top_feature": NaN,
+    "top_feature_importance": NaN,
+    "Model": "Support_Vector_RBF"
+  }
+}

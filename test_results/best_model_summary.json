@@ -1,0 +1,21 @@
+{
+  "best_feature_set": "descriptors",
+  "best_model": "Extra_Trees",
+  "target_column": "measured_log_solubility",
+  "timestamp": "2026-07-21T16:15:02.018918",
+  "metrics": {
+    "Test_R2": 0.8144752587830181,
+    "Test_RMSE": 0.6677049254723217,
+    "Test_MAE": 0.6160749999999994,
+    "Explained_Variance": 0.8301974649667616,
+    "Max_Error": 0.869999999999997,
+    "Train_R2": 1.0,
+    "Train_RMSE": 2.3102244613642867e-15,
+    "Train_MAE": 1.6653345369377348e-15,
+    "CV_R2_mean": -0.880857548119107,
+    "CV_R2_std": 1.008726402128514,
+    "top_feature": "NumAromaticRings",
+    "top_feature_importance": 0.10540254066038625,
+    "Model": "Extra_Trees"
+  }
+}
